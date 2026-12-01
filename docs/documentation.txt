@@ -1,0 +1,58 @@
+📘 Documentation – QR Master Pro - PHP Generator & Scanner
+
+
+QR Master Pro is a powerful PHP QR Code Generator & Scanner that supports 50+ QR code types including URLs, Text, Emails, WiFi, WhatsApp, Bitcoin, vCard, SMS, Calendar Events, and more.
+
+It allows users to generate, customize, and scan QR codes in a modern and responsive interface. You can fully personalize your QR codes with gradients, custom colors, and embedded logos. Export your QR codes in multiple high-quality formats such as PNG, SVG, PDF and ​​JPEG.
+
+The built-in QR scanner makes it easy to decode QR codes directly by uploading or drag-and-dropping an image. Everything works 100% client-side, which ensures fast performance, enhanced privacy, and no external API requirements.
+
+The design is clean, mobile-friendly, and supports Light & Dark mode, making it suitable for all devices. Installation is straightforward with included documentation, and the script is ready to be used on personal projects, business websites, or even as a SaaS tool.
+
+This tool is AdSense-friendly and SEO optimized, which makes it ideal for developers, agencies, and entrepreneurs who want to add a professional QR code solution to their website or offer it as an online service.
+
+Key Highlights
+50+ QR code types supported (URL, Text, Email, WiFi, Bitcoin, etc.)
+QR code scanner (upload & drag-and-drop images)
+Export formats: PNG, SVG, PDF, JPEG
+Logo embedding and gradient color customization
+Responsive design with Light & Dark mode toggle
+100% client-side generation & scanning (fast and private)
+Easy setup with documentation included
+Perfect for business websites, agencies, and SaaS projects
+👉 With QR Master Pro, you get a complete and ready-to-use QR toolkit built with PHP. Fast, reliable, and designed for modern web projects.
+
+
+🛠 Requirements
+
+
+PHP 7.4+ (PHP 8 recommended)
+Apache or Nginx web server
+GD or Imagick extension enabled
+MySQL / MariaDB (if user accounts or logging are enabled)
+Modern web browser (Chrome, Edge, Firefox, Safari) for QR generation & scanning
+Basic hosting environment with SSL (recommended for production use)
+
+📂 Installation & Instructions
+Upload Files
+Upload Zip File on Filemanager and extract zip file , move all file on filemanager. 
+No Database Required.
+Refresh Domain and chack all is fully working Done.
+Configure Script (Optional)
+Open config.php to adjust default settings (e.g., site name, meta tags, AdSense codes).
+
+Access Tool
+Visit yourdomain.com/ to use the generator.
+
+🎯 How to Use
+Select QR Code Type (e.g., Website, WiFi, Email).
+Enter the required details (e.g., WiFi SSID, password).
+Click Generate QR Code.
+Download in PNG, JPG, SVG, or PDF.
+Use the QR Scanner tab to scan codes directly.
+
+Support & Contact
+If you face any issue with installation, setup, or customization, feel free to reach out:
+
+📧 Support Email: awaisdev5765@gmail.com
+
